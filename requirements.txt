@@ -1,0 +1,10 @@
+# Core (required) — the data/metrics/baselines/TSV-test layer runs on these alone
+numpy>=1.24
+scipy>=1.10
+
+# Full method (optional) — needed for the TRACE transformer + contrastive pretraining
+torch>=2.0
+
+# Stronger baselines (optional)
+scikit-learn>=1.3
+xgboost>=2.0
